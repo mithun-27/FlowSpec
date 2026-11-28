@@ -7,6 +7,9 @@ workflow. An LLM may optionally explain errors, but it is never part of
 the trusted type-checking path.
 
 Status: planned for v0.4.0; not implemented yet. See ``docs/PROGRESS.md``.
+
+Until then, diagnostics carry only facts a pass actually knows; no guessed
+replacement step is inserted into the workflow.
 """
 
 from typing import NoReturn
