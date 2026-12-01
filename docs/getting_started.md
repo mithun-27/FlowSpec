@@ -58,6 +58,9 @@ An invalid workflow fails with structured diagnostics and exit code 1:
 flowspec compile examples/invoice_processing/workflow_invalid.yaml
 ```
 
+Other stable exit codes: 2 for configuration/file errors, 4 for commands
+that are not implemented yet, and 5 for invalid CLI usage.
+
 The Python API works the same way:
 
 ```python
