@@ -32,6 +32,9 @@ and configuration always produce the same result. Missing or unreadable
 source files raise `flowspec.exceptions.ConfigurationError`; the CLI
 maps that to exit code 2.
 
+`compile` writes no files. `export_ir` and `export_result` return strings;
+the CLI decides where output goes.
+
 ## Core objects
 
 All importable from the package root (`from flowspec import ...`):
