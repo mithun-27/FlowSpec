@@ -28,7 +28,8 @@ CustomerID != InvoiceID
 ```
 
 Assigning a `CustomerID` where an `InvoiceID` is required is an error
-(E202), not a silent pass.
+(E202), not a silent pass. Nominal identity is by declared name, not by
+the underlying representation.
 
 ## Generic types
 
