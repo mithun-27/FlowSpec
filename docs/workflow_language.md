@@ -8,6 +8,10 @@ FlowSpec's first release deliberately avoids inventing a programming
 language. Workflows are **data** — YAML or JSON documents with a stable,
 versioned schema that can evolve into a dedicated language later.
 
+In v0.1.0 expressions are deliberately small: `$input.name` references,
+`$step.output` references, and primitive literals. Nested property access
+is not supported yet.
+
 ## Project structure
 
 ```text
