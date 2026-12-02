@@ -5,7 +5,8 @@
 > exist yet. See [PROGRESS.md](PROGRESS.md) for what is implemented today.
 
 Until auto-import lands, tools are declared in a hand-written YAML or JSON
-registry file and passed to the compiler. See
+registry file and passed to the compiler — that is the only supported path
+in v0.1.0. See
 [`examples/invoice_processing/tools.yaml`](../examples/invoice_processing/tools.yaml)
 for a working example and [workflow_language.md](workflow_language.md) for
 the schema format.
