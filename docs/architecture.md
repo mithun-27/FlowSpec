@@ -18,6 +18,10 @@ runtime concerns. Compilation is also never authorization.
 
 ## Products
 
+Only the CLI layer may depend on terminal-formatting libraries. Core
+returns structured data and plain strings, so it stays usable from any
+client, including tests and other libraries.
+
 FlowSpec is four connected products:
 
 | Product | Role |
