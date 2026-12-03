@@ -10,8 +10,8 @@ compiler for AI agent tool workflows.**
 **The v0.1.0 compiler foundation is implemented and green.** The full
 pipeline — parsing, AST construction, name resolution, semantic
 analysis, type inference and checking, dependency graphs, cycle
-detection, topological scheduling, constraint analysis, and versioned
-IR generation — works today, with a CLI (`flowspec init`, `inspect`,
+detection, reachability (E303), topological scheduling, constraint
+analysis, and versioned IR generation — works today, with a CLI (`flowspec init`, `inspect`,
 `parse`, `compile`, `explain`, `export`) and a public Python API.
 
 - What works today: the compiler core, the CLI, deterministic JSON IR
