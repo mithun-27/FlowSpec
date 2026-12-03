@@ -25,6 +25,9 @@ Public API (see ``docs/api_reference.md``):
 - ``Type`` / ``TypeChecker`` — FlowSpec types and compatibility checking.
 - ``WorkflowGraph`` — the dependency graph.
 - ``Diagnostic`` — structured error information.
+
+Importing this package has no side effects: it reads no project files,
+starts no runtime, and never executes a tool.
 """
 
 from flowspec._version import __version__
