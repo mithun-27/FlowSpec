@@ -11,5 +11,8 @@ logic stays out of the core type system. Subpackages:
 
 None of these integrations execute tools during discovery or compilation.
 
+Importing an integration package must not contact external services or read
+credentials.
+
 Status: planned; not implemented yet. See ``docs/PROGRESS.md``.
 """
