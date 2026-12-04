@@ -11,5 +11,8 @@ Deterministic JSON means sorted keys, no timestamps, and values derived
 only from the compilation input — the same workflow always produces
 byte-for-byte identical output, which makes exports diff-friendly.
 
+Export functions return strings and never write files; callers choose the
+destination.
+
 See ``docs/PROGRESS.md``.
 """
