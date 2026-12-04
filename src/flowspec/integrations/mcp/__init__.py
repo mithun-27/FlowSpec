@@ -7,7 +7,8 @@ and require explicit annotation or a permissive mode.
 
 Security invariants: tools are never executed during discovery, secrets are
 never exposed in diagnostics, and credentials are never persisted in
-project files.
+project files. Schema import is read-only metadata discovery, not tool
+invocation.
 
 Status: planned for v0.3.0; not implemented yet. See ``docs/PROGRESS.md``.
 """
