@@ -12,6 +12,9 @@ tool documents are untrusted input, so no arbitrary Python objects are
 constructed from them. The AST that reaches later passes is the same
 regardless of whether the source was YAML or JSON.
 
+Parsing reads source text only; it never executes tools or workflow
+content.
+
 Status: implemented for the v0.1.0 compiler foundation; see
 ``docs/PROGRESS.md``.
 """
