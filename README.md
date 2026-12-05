@@ -17,7 +17,7 @@
 
 ## Current Status
 
-**✅ v0.1.0 compiler foundation is complete.** All core functionality
+**The v0.1.0 compiler foundation is complete.**
 is implemented: parsing, AST construction, name resolution, semantic
 analysis, type inference and checking, dependency graphs, cycle detection,
 topological scheduling, constraint analysis, versioned IR generation,
