@@ -35,7 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     values, and suggestions; deterministic JSON exporters.
 - Reachability analysis (E303): dead steps that cannot reach a workflow
   output or a required side effect are reported and block IR emission.
-- Test suite: 323 tests in total — 281 unit tests, 40 CLI integration
+- Test suite: 332 tests in total — 288 unit tests, 42 CLI integration
   tests, and 2 Hypothesis property tests (generated valid workflows compile
   with order, staging, and determinism guarantees; random DAGs sort and
   stage correctly).
