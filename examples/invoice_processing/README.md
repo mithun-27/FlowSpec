@@ -43,7 +43,9 @@ execution stages: customer, invoice, payment/send
 ```
 
 The `payment` and `send` steps have no data dependency between them, so
-the execution plan runs them in parallel in stage 3.
+the execution plan runs them in parallel in stage 3. The workflow uses only
+v0.1.0 expression forms: `$input.*` references, `$step.output` references,
+and literals.
 
 Use `flowspec explain workflow.yaml` to see every step's dependencies,
 parameter origins, and types, or `flowspec export workflow.yaml` to dump
