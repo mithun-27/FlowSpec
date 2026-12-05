@@ -21,15 +21,15 @@ construction, name resolution, semantic analysis, type inference and
 checking, dependency graphs, cycle detection, topological scheduling,
 constraint analysis, versioned IR generation, deterministic JSON
 export, and the CLI (`version`, `init`, `inspect`, `parse`, `compile`,
-`explain`, `export`) with stable exit codes. The full suite — 281 unit
-tests, 40 CLI integration tests, and 2 Hypothesis property tests (150
+`explain`, `export`) with stable exit codes. The full suite — 288 unit
+tests, 42 CLI integration tests, and 2 Hypothesis property tests (150
 generated examples) — passes alongside ruff and mypy.
 
 Deliberately not implemented yet: dataflow and effect analysis (v0.2.0),
-reachability analysis (v0.2.0), all integrations (MCP / OpenAPI /
-Python tool registration, v0.3.0), the execution runtime, graph
-rendering (v0.4.0), and correction suggestions (v0.4.0). Those commands
-and modules report themselves honestly and exit with code 4.
+all integrations (MCP / OpenAPI / Python tool registration, v0.3.0), the
+execution runtime, graph rendering (v0.4.0), and correction suggestions
+(v0.4.0). Those commands and modules report themselves honestly and exit
+with code 4.
 
 ## Foundations
 
@@ -126,7 +126,7 @@ and modules report themselves honestly and exit with code 4.
 | Suite | Status | Notes |
 | ----- | ------ | ----- |
 | Unit tests | ✅ | 281 tests across every implemented module |
-| Integration tests | ✅ | 40 CLI tests: commands, exit codes, project setup |
+| Integration tests | ✅ | 42 CLI tests: commands, exit codes, project setup |
 | Negative-path tests | ✅ | Every pass has failure-mode tests (E001-E402, E601) |
 | Property tests (Hypothesis) | ✅ | Valid-workflow compilation; DAG ordering/staging (150 examples each) |
 | Benchmarks | ⬜ | |
