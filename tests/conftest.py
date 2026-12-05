@@ -1,7 +1,7 @@
 """Shared pytest fixtures for the FlowSpec test suite.
 
-Status: scaffolding — fixtures are added together with the compiler
-features they exercise.
+Provides stable paths to the repository examples so tests can compile real
+workflow fixtures without hard-coding locations.
 """
 
 from pathlib import Path
