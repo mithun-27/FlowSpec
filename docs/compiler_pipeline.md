@@ -24,7 +24,7 @@ diagnostics and a non-executable analysis report.
 | P5 | Type inference | Infer expression types from declarations and contracts |
 | P6 | Type checking | Validate assignments against the central compatibility rules |
 | P7 | Dependency analysis | Extract dependency edges between steps |
-| P8 | Graph analysis | Detect cycles and compute topological ordering |
+| P8 | Graph analysis | Detect cycles, topological ordering, and reachability (E303) |
 | P9 | Dataflow analysis | Track value origins (v0.2.0) |
 | P10 | Constraint analysis | Evaluate deterministic constraints |
 | P11 | Effect analysis | Check side effects and permissions (v0.2.0) |
