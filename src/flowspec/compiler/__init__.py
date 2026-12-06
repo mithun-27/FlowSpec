@@ -9,7 +9,8 @@ Submodules:
 
 Compilation never executes tools; only an explicit runtime invocation may.
 The versioned IR is the hand-off artifact: downstream tooling consumes it
-instead of re-running the pipeline.
+instead of re-running the pipeline. Pipeline failures surface as
+diagnostics in the result, not as uncaught workflow errors.
 
 Status: implemented for the v0.1.0 compiler foundation; see
 ``docs/PROGRESS.md``.
