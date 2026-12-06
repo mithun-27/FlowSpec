@@ -14,6 +14,7 @@ data — they never print or decide presentation. The ``formatter`` module
 is the single place that renders diagnostics for humans, and it is called
 by the CLI, not by the pipeline. Codes and severities are stable data; the
 human-readable rendering may change without changing the records.
+Diagnostics describe observed facts; they never suggest executing a tool.
 
 Status: implemented for the v0.1.0 compiler foundation; see
 ``docs/PROGRESS.md``.
