@@ -10,7 +10,8 @@ later in the file. Workflow problems such as unknown variables are
 returned as E103 diagnostics, never raised as exceptions.
 
 Both passes report findings as data; they never rewrite the AST or decide
-how diagnostics are presented.
+how diagnostics are presented. Missing symbols are recorded as diagnostics
+so later passes can avoid cascading guesses.
 
 Status: implemented for the v0.1.0 compiler foundation; see
 ``docs/PROGRESS.md``.
