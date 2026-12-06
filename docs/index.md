@@ -20,6 +20,8 @@ analysis, and versioned IR generation — works today, with a CLI (`flowspec ini
   integrations (v0.3.0+), graph rendering (v0.4.0), and the execution
   runtime.
 - See [PROGRESS.md](PROGRESS.md) for the live implementation checklist.
+- Compilation is static and never executes tools; invalid workflows produce
+  no executable IR.
 
 ## Documentation map
 
