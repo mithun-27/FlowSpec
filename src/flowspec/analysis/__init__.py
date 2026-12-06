@@ -19,4 +19,7 @@ Analyzers are read-only: they take the workflow AST plus the tool
 registry and return a diagnostic collection. They never rewrite the AST,
 never execute a tool, and never touch the terminal, so the same input
 always yields the same diagnostics.
+
+Planned analyzers keep the same contract: diagnostics in, no mutations
+out.
 """
