@@ -17,3 +17,5 @@
 - Security invariants are binding: compilation never executes tools, and
   workflow files are untrusted input. See
   [`SECURITY.md`](../SECURITY.md).
+- Prefer small, reviewable pull requests with tests over large mixed
+  changes.
