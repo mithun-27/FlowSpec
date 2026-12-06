@@ -60,7 +60,7 @@ Version note: `flowspec.__version__` is `"0.1.0.dev0"`; the IR carries its own
 `CompilationResult` exposes `workflow_name`, `diagnostics`, `ir`,
 `graph`, `stages`, and the `success`, `error_count`, `warning_count`,
 and `execution_order` properties, plus `summary()`, `formatted()`, and
-`to_dict()`.
+`to_dict()`. `formatted()` returns plain text; `to_dict()` is JSON-friendly.
 
 ## Exporting artifacts
 
