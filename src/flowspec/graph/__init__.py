@@ -16,4 +16,7 @@ Status: implemented for the v0.1.0 compiler foundation; see
 Ordering is deterministic: whenever several steps are ready at once, the
 ready set is processed in sorted step-id order. The same graph therefore
 always produces the same topological order and the same parallel stages.
+
+Graphs are built from resolved references only; unresolved names produce no
+edges.
 """
