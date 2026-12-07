@@ -7,6 +7,8 @@ definitions.
 ``walk`` yields nodes in source order; ``ASTVisitor`` dispatches by node
 type, and both handle the expression and workflow trees uniformly.
 
+Visitors observe the tree; they do not mutate nodes or reorder children.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
