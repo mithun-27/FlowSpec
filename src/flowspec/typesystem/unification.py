@@ -10,6 +10,9 @@ both sides accept. An LLM is never used for type checking.
 When unification fails the result carries no type, never a guessed or
 fallback type — callers report the incompatibility instead.
 
+Unification has no side effects and no I/O; the same inputs always produce
+the same result.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
