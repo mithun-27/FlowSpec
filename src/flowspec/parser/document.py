@@ -17,6 +17,9 @@ workflow/step context. YAML is the primary format and is fully located.
 Locations are keyed by container identity, so copies of the parsed tree do
 not retain positions — always locate against the original document.
 
+The document holds the parsed data as-is; it never normalizes values or
+executes embedded content.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
