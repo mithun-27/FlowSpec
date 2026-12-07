@@ -7,6 +7,9 @@ this module produces plain strings, and the CLI layer may colorize them.
 Output is stable and sortable: diagnostics keep their deterministic order,
 and ``format_summary`` reports error and warning counts without escapes.
 
+Formatting is pure: it reads diagnostic records and returns strings with no
+side effects.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
