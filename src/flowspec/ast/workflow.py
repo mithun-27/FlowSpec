@@ -8,6 +8,9 @@ expression.
 Steps preserve declaration order, while inputs and outputs are keyed by
 name; the AST is format-independent and holds no YAML/JSON specifics.
 
+No node stores execution results or runtime handles; the tree is a static
+description of the workflow.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
