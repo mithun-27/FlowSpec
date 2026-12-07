@@ -9,6 +9,9 @@ mandatory pass — an invalid workflow always has ``ir is None``.
 A result is a frozen record: it reports the outcome and renders it on
 request, but it never starts execution or mutates the compiled artifacts.
 
+``success`` is derived from diagnostics, not a separately stored flag, so a
+result cannot claim success while carrying errors.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
