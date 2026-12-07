@@ -9,6 +9,9 @@ declarations under strict typing.
 Inference is purely local and deterministic: it consults only declarations
 and tool contracts, never external state or a model.
 
+When a reference cannot be resolved, inference reports no invented type; the
+missing symbol is handled by name resolution diagnostics.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
