@@ -9,6 +9,9 @@ Only the file extension selects the parser: ``.json`` uses the JSON parser
 and every other suffix uses safe YAML. Content is never sniffed, so a
 mislabeled file is parsed strictly as its extension implies.
 
+Read failures surface as ``ConfigurationError`` (exit code 2), not as
+workflow diagnostics.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
