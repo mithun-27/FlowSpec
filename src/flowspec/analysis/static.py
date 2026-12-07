@@ -23,6 +23,9 @@ v0.2.0 and will plug into this orchestrator.
 The analyzer aggregates diagnostics without changing the workflow; it is a
 reporting pass, not a transformation, and never interrupts compilation.
 
+Its input is the already-resolved workflow state; it does not read files or
+consult external services.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
