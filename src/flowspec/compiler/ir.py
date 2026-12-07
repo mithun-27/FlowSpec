@@ -14,6 +14,9 @@ Invalid workflows are never exported as executable IR.
 changes. The recorded ``compiler_version`` is informational metadata; it
 never affects compatibility decisions or diagnostic codes.
 
+The IR carries data only: it contains no callables, no file handles, and no
+executable tool bindings.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
