@@ -36,6 +36,7 @@ Quick tips:
 - Run a specific test module: `python -m pytest tests/unit/test_pipeline.py -v`
 - Run property tests with example output: `python -m pytest tests/property -v --hypothesis-show-statistics`
 - Compile the example: `flowspec compile examples/invoice_processing/workflow.yaml`
+- Before pushing, run the full local gate: `python -m pytest -q`, `python -m ruff check src tests`, `python -m ruff format --check src tests`, and `python -m mypy src`.
 
 ## Common tasks
 
