@@ -8,6 +8,7 @@ resolution) never invents a graph edge.
 
 Each edge keeps the source location of the consuming argument, so later
 graph diagnostics point at the exact expression rather than the step.
+The extractor reads the AST and symbol table only; it never mutates either.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
