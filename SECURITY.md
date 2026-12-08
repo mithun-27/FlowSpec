@@ -8,7 +8,8 @@ privately using GitHub's **"Report a vulnerability"** option on the
 repository.
 
 Please do not open public issues for vulnerabilities. We aim to respond to
-reports promptly.
+reports promptly. When possible, include reproduction steps, affected
+versions, and the expected security impact.
 
 ## Trust model
 
