@@ -20,7 +20,8 @@ twice.
 
 The pipeline runs this engine only on otherwise-clean workflows, so a
 constraint violation never duplicates a more precise error from an earlier
-pass.
+pass. The engine returns violations as data; it never raises for workflow
+errors and never mutates its inputs.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
