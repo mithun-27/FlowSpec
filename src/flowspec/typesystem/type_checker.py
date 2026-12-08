@@ -30,6 +30,7 @@ Obj    Obj                        required properties present
 
 The checker returns structured results only: it never prints, and it
 never depends on a formatter or a console. The CLI renders its outcomes.
+It is pure: type comparisons return data with no side effects or I/O.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
