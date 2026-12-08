@@ -11,7 +11,8 @@ limit.
   (self-dependency).
 
 Detection is read-only: it returns ``Cycle`` records for the diagnostic
-layer and never rewrites or removes graph edges.
+layer and never rewrites or removes graph edges. Reported cycle paths follow
+graph adjacency order, so the same graph yields the same diagnostics.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
