@@ -11,6 +11,7 @@ runs after every step it consumes has completed.
 
 Stages are a plan, not an executor: this module never invokes tools or
 changes the graph. An execution runtime, when added, consumes the plan.
+Scheduling uses local degree counts and never mutates the graph.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
