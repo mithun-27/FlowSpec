@@ -10,6 +10,7 @@ Cyclic graphs have no valid order. Cycles are diagnosed by
 
 This module computes a linear order only. It never groups steps into
 parallel stages (see :mod:`flowspec.graph.scheduler`) and never runs them.
+The sort uses local degree counts and never mutates the graph.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
