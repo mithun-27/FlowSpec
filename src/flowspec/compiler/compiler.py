@@ -15,6 +15,9 @@ elsewhere. Missing or unreadable files raise
 Compilation is deterministic and never executes a tool. Each call builds a
 fresh pipeline from the stored config; results carry no cached state.
 
+Workflow issues are reported in the returned result; only missing or
+unreadable project files raise ``ConfigurationError``.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
