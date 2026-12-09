@@ -9,6 +9,9 @@ Status: planned for v0.2.0; not implemented yet. See ``docs/PROGRESS.md``.
 
 E501 is reserved for this check; until then declared permissions are
 metadata only and are never treated as proof of authorization.
+
+No permission pass runs in v0.1.0; permission enforcement remains a runtime
+responsibility.
 """
 
 __all__ = ["PermissionAnalyzer"]
