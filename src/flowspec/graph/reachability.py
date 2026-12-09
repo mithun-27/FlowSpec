@@ -19,6 +19,9 @@ follows the graph's declaration order.
 Analysis is read-only: it returns unreachable step ids for E303 diagnostics
 and leaves those steps in the compiled workflow.
 
+Steps with unknown tools are left to name resolution; reachability only
+inspects tool effects the registry can confirm.
+
 Status: implemented for the v0.1.0 compiler foundation; see
 ``docs/PROGRESS.md``.
 """
