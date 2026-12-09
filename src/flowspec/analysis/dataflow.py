@@ -8,6 +8,9 @@ Status: planned for v0.2.0; not implemented yet. See ``docs/PROGRESS.md``.
 
 Until then, name resolution and type inference handle references directly;
 no separate value-origin graph is built.
+
+No dataflow pass runs in v0.1.0; this placeholder marks the planned
+boundary without affecting compilation.
 """
 
 from typing import NoReturn
