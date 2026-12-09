@@ -30,6 +30,9 @@ everything about the *workflow itself* is reported as diagnostics.
 The pipeline never writes files or mutates the parsed AST; callers decide
 how to render or export the returned result.
 
+Diagnostics are accumulated in one sink and sorted once when the result is
+built, so every early-exit path reports the same deterministic order.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
