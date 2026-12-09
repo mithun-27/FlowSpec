@@ -14,6 +14,9 @@ Types are frozen and hashable; structural equality is exact. Nominal
 identity is by declared name, not representation; assignability is decided
 by the central type checker, never by these records.
 
+Type values carry no source locations or inference metadata; those belong to
+diagnostics and compiler passes.
+
 Status: implemented for the v0.1.0 compiler foundation.
 """
 
