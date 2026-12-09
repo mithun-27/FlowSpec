@@ -9,6 +9,9 @@ Status: planned; not implemented yet. See ``docs/PROGRESS.md``.
 
 Adapters are separate from the compiler: compilation never loads a backend,
 opens a connection, or checks credentials.
+
+Construction fails fast so callers cannot mistake this placeholder for a real
+adapter.
 """
 
 __all__ = ["ToolAdapter"]
