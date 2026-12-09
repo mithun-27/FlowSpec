@@ -7,6 +7,8 @@ Status: planned for v0.4.0; not implemented yet. See ``docs/PROGRESS.md``.
 
 Until then ``render_graph`` raises ``NotImplementedError`` rather than
 emitting a partial graph; the CLI reports that honestly (exit code 4).
+
+The placeholder raises immediately; no graph is inspected or rendered.
 """
 
 from typing import NoReturn
