@@ -3,13 +3,14 @@
 Identifies declared ``read``, ``write``, ``external_write``,
 ``destructive``, ``financial``, ``network``, and ``unknown`` effects,
 flags destructive tools and operations requiring confirmation, and
-preserving effect information in the IR. Compilation is never treated as
+preserves effect information in the IR. Compilation is never treated as
 authorization (E502).
 
 Status: planned for v0.2.0; not implemented yet. See ``docs/PROGRESS.md``.
 
 E502 is reserved for unsafe side-effect configuration. Today effect names
-are validated as structure, but no effect policy is enforced.
+are validated as structure, but no effect policy is enforced. The
+placeholder below fails fast instead of pretending analysis exists.
 """
 
 __all__ = ["EffectAnalyzer"]
