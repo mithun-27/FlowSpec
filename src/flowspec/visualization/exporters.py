@@ -11,7 +11,8 @@ graph rendering) are planned for later releases; see
 
 ``export_ir`` refuses to render a failed compilation, while
 ``export_result`` can export its diagnostics. Neither writes files — the
-CLI decides where output goes.
+CLI decides where output goes. Exporters return JSON strings only and
+perform no file I/O.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
