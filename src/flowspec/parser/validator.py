@@ -4,7 +4,7 @@ Validates that loaded YAML/JSON documents conform to the FlowSpec schema
 shapes (specification §5) *before* AST construction, reporting all E002
 structure diagnostics it can find — not just the first. Type expressions
 and reference syntax are checked by later passes; this module only checks
-shape.
+shape. Validation is read-only and never mutates the input document.
 
 Effect names are part of that shape: values outside ``KNOWN_EFFECTS`` are
 reported as E002 here, never passed through to the type system.
