@@ -6,7 +6,8 @@ separate: nodes describe what the workflow *says*, later passes attach what
 it *means*.
 
 ``SourceLocation.unknown`` supplies a placeholder when a parser cannot pin
-a position, keeping every node location-bearing.
+a position, keeping every node location-bearing. Nodes are data only and
+never carry behavior that executes tools.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
