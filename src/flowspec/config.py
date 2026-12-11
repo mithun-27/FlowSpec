@@ -10,7 +10,8 @@ validation, and IR generation are all on. Callers opt into permissive
 behavior explicitly rather than getting it by accident.
 
 ``CompilerConfig`` is frozen: every pass sees the same snapshot for an
-entire run, so behavior never changes mid-compilation.
+entire run, so behavior never changes mid-compilation. It holds
+configuration only and never performs file I/O by itself.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
