@@ -10,7 +10,8 @@ sorted tuples; the serialized form sorts edges, so two compilations of
 the same workflow always produce identical graphs.
 
 The graph is read-only after construction; cycle detection, sorting, and
-scheduling consume it without mutating edges.
+scheduling consume it without mutating edges. It stores the edges it is
+given and does not perform semantic validation on its own.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
