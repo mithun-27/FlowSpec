@@ -5,6 +5,8 @@ Categories group the codes; every diagnostic produced anywhere in the
 compiler carries one of these codes. New conditions get new codes rather
 than reusing an existing code with a different meaning.
 
+This module defines the registry only; it does not emit diagnostics by itself.
+
 ====== ============================================= ==========================
 Code   Category                                      Meaning
 ====== ============================================= ==========================
