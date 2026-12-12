@@ -7,7 +7,8 @@ objects. Malformed expressions raise :class:`TypeParseError` (E205) with
 the position of the failure.
 
 Parsing is a pure function of the input string: configuration, environment,
-and registry state never affect the resulting type.
+and registry state never affect the resulting type. On invalid input it
+raises ``TypeParseError``; it never guesses a type.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
