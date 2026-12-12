@@ -8,6 +8,7 @@ type names their contracts declare — the basis for unknown-type policy
 
 Definitions are frozen and registered by unique name; a duplicate
 registration is rejected rather than silently overwriting the first.
+Lookups are read-only and never mutate registered definitions.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
