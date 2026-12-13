@@ -8,7 +8,8 @@ Resolution is order-independent — forward references are allowed as long
 as the dependency graph remains valid.
 
 Resolution runs before type checking, so later passes can assume every
-surviving reference already names a known symbol.
+surviving reference already names a known symbol. Resolution is read-only
+and reports diagnostics rather than repairing references.
 
 Cascade prevention: a step whose tool is not registered is declared with
 ``contract_known=False`` so references *to* that step are not re-reported as
