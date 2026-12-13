@@ -9,7 +9,8 @@ the trusted type-checking path.
 Status: planned for v0.4.0; not implemented yet. See ``docs/PROGRESS.md``.
 
 Until then, diagnostics carry only facts a pass actually knows; no guessed
-replacement step is inserted into the workflow.
+replacement step is inserted into the workflow. The placeholder raises
+``NotImplementedError`` rather than returning invented suggestions.
 """
 
 from typing import NoReturn
