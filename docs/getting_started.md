@@ -52,6 +52,9 @@ execution order: customer -> invoice -> payment -> send
 execution stages: customer, invoice, payment/send
 ```
 
+Compilation only analyzes the workflow; it never invokes the tools it
+describes. Running the workflow is a separate, explicit step.
+
 An invalid workflow fails with structured diagnostics and exit code 1:
 
 ```bash
