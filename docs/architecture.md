@@ -14,7 +14,8 @@ is allowed to run it.
 FlowSpec validates **static** properties: declared contracts, types,
 references, dependency structure. It does not guarantee runtime success —
 an API being offline, invalid credentials, or a record not existing are
-runtime concerns. Compilation is also never authorization.
+runtime concerns. Compilation is also never authorization. The compiler
+reports facts and a static plan; it never performs the tool calls it checks.
 
 ## Products
 
