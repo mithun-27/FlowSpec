@@ -13,7 +13,8 @@ Expressions whose references did not resolve are skipped — they are
 already reported (E102/E103).
 
 The analyzer only reports: it never rewrites the AST, and it defers all
-compatibility decisions to the central type checker.
+compatibility decisions to the central type checker. It never executes
+tools.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
