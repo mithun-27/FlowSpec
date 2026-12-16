@@ -8,6 +8,7 @@ in :mod:`flowspec.diagnostics.formatter` and the CLI.
 
 Records are frozen. Aggregation drops exact duplicates (same code, file,
 position, message, step, and severity) and sorts the rest deterministically.
+Diagnostics are values only; they never print or format themselves.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
