@@ -9,7 +9,8 @@ registry file and passed to the compiler — that is the only supported path
 in v0.1.0. See
 [`examples/invoice_processing/tools.yaml`](../examples/invoice_processing/tools.yaml)
 for a working example and [workflow_language.md](workflow_language.md) for
-the schema format.
+the schema format. Importing an integration package has no side effects: it
+does not contact external services, read credentials, or execute tools.
 
 ## Model Context Protocol (MCP) — v0.3.0
 
