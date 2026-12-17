@@ -6,7 +6,9 @@
 
 The type system is owned by FlowSpec — Pydantic and JSON Schema may
 validate external structures, but semantic type checking is FlowSpec's
-own. Checking is deterministic; an LLM never participates.
+own. Checking is deterministic; an LLM never participates. Compatibility
+rules are centralized in ``flowspec.typesystem.type_checker.TypeChecker``;
+no other pass decides whether one type satisfies another.
 
 ## Primitive types
 
