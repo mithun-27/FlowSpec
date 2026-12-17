@@ -10,7 +10,8 @@ versioned schema that can evolve into a dedicated language later.
 
 In v0.1.0 expressions are deliberately small: `$input.name` references,
 `$step.output` references, and primitive literals. Nested property access
-is not supported yet.
+is not supported yet. Parsed documents are bounded by size and nesting
+limits, and duplicate keys are rejected rather than silently dropped.
 
 ## Project structure
 
