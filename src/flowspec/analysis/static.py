@@ -17,8 +17,9 @@ mandatory invariant did not survive compilation — it is never duplicate
 noise for workflow-authoring mistakes. The pipeline runs this pass only
 after every earlier pass is clean.
 
-Effect, permission, reachability, and dataflow analyzers arrive in
-v0.2.0 and will plug into this orchestrator.
+Effect, permission, and dataflow analyzers arrive in v0.2.0 and will
+plug into this orchestrator; reachability (E303) is already wired into
+the compiler pipeline.
 
 The analyzer aggregates diagnostics without changing the workflow; it is a
 reporting pass, not a transformation, and never interrupts compilation.
