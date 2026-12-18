@@ -8,6 +8,7 @@ definitions.
 type, and both handle the expression and workflow trees uniformly.
 
 Visitors observe the tree; they do not mutate nodes or reorder children.
+Neither traversal nor dispatch evaluates expressions or invokes tools.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
