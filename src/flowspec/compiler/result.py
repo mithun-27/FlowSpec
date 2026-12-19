@@ -10,7 +10,9 @@ A result is a frozen record: it reports the outcome and renders it on
 request, but it never starts execution or mutates the compiled artifacts.
 
 ``success`` is derived from diagnostics, not a separately stored flag, so a
-result cannot claim success while carrying errors.
+result cannot claim success while carrying errors. Its ``summary()``,
+``formatted()``, and ``to_dict()`` helpers return plain values without
+writing files.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
