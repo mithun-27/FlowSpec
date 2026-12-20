@@ -8,7 +8,8 @@ Output is stable and sortable: diagnostics keep their deterministic order,
 and ``format_summary`` reports error and warning counts without escapes.
 
 Formatting is pure: it reads diagnostic records and returns strings with no
-side effects.
+side effects. Formatters take any iterable of diagnostics and never mutate
+their input or require the compiler's internal pipeline.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
