@@ -18,7 +18,8 @@ Locations are keyed by container identity, so copies of the parsed tree do
 not retain positions — always locate against the original document.
 
 The document holds the parsed data as-is; it never normalizes values or
-executes embedded content.
+executes embedded content. Depth checks use an iterative stack, so deeply
+nested hostile input is rejected without hitting the recursion limit.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
