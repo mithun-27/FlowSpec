@@ -13,7 +13,8 @@ AST nodes are immutable records that retain the parser's source locations,
 so every later pass can point diagnostics at the originating text.
 
 The builder constructs nodes only; it does not resolve names, infer types,
-or validate tool contracts.
+or validate tool contracts. Expressions are classified into frozen AST
+nodes and never evaluated as Python or shell syntax.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
