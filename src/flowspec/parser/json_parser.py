@@ -12,7 +12,8 @@ Duplicate object keys are rejected through the decoder's object hook,
 matching the YAML parser's behavior so neither format silently drops data.
 
 The same size and depth limits apply to JSON as to YAML, so both formats
-are bounded against hostile input.
+are bounded against hostile input. Parsing uses only the standard JSON
+decoder — never ``eval`` or ``pickle``.
 
 Status: implemented for the v0.1.0 compiler foundation.
 """
