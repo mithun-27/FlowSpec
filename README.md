@@ -18,10 +18,11 @@
 ## Current Status
 
 **The v0.1.0 compiler foundation is complete.**
-is implemented: parsing, AST construction, name resolution, semantic
-analysis, type inference and checking, dependency graphs, cycle detection,
-topological scheduling, constraint analysis, versioned IR generation,
-and a full CLI and Python API.
+
+The following is implemented: parsing, AST construction, name resolution,
+semantic analysis, type inference and checking, dependency graphs, cycle
+detection, topological scheduling, constraint analysis, versioned IR
+generation, and a full CLI and Python API.
 
 - What works today: the compiler core, CLI (`flowspec version`, `init`,
   `inspect`, `parse`, `compile`, `explain`, `export`), deterministic JSON
